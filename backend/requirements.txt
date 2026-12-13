@@ -1,0 +1,26 @@
+# Framework
+fastapi[standard]
+
+# Database
+sqlalchemy
+asyncpg
+alembic
+
+# Configuration and validation
+pydantic
+pydantic-settings
+
+# Authentication and security
+pyjwt
+pwdlib[argon2]
+
+# HTTP and integrations
+httpx
+
+# Testing
+pytest
+pytest-asyncio
+
+# Code quality
+ruff
+mypy
