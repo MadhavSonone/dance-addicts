@@ -3,7 +3,7 @@ from fastapi import FastAPI
 app = FastAPI(
     title="Dance-Addicts",
     description="join the community!",
-    version="1.0.0",
+    version="0.1.0",
 )
 
 @app.get("/")
