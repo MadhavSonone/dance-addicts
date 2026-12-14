@@ -3,6 +3,7 @@ fastapi[standard]
 
 # Database
 sqlalchemy
+sqlalchemy[asyncio]
 asyncpg
 alembic
 
